@@ -1,0 +1,7 @@
+.idea/
+cmake-build-*/
+build/
+build-*/
+compile_commands.json
+*.iml
+.DS_Store
